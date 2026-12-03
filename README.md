@@ -10,8 +10,16 @@
 
 - **أندرويد · Android:** [Tarjuman.apk (أحدث نسخة · latest)](https://github.com/ahmedsamyegy200-stack/tarjuman-app/releases/latest/download/Tarjuman.apk) — أو من https://tarjuman.app/download
 - **آيفون والكمبيوتر من المتصفح · iPhone & computer (browser):** https://tarjuman.app/app/
-- **ويندوز · Windows PC app:** https://tarjuman.app/pc/ — يسمع صوت الكمبيوتر نفسه ويعرض الترجمة فوق اللعبة
-- **الترجمة على التلفزيون · Subtitles on the TV:** LG وأندرويد TV — https://tarjuman.app/tv/guide
+- **ويندوز · Windows PC app:** https://tarjuman.app/pc/ — يسمع صوت الكمبيوتر نفسه ويعرض الترجمة فوق اللعبة · hears the PC's own sound and shows subtitles over the game
+- **شاشات LG · LG TVs (webOS):** الترجمة العربية مكتوبة فوق اللعبة والصورة كما هي. ترجمان قيد المراجعة في متجر LG، وحتى يصدر ثبّته من موبايل أندرويد في دقائق · In review on the LG Content Store; until then install it from an Android phone in minutes: https://tarjuman.app/tv/lg/ ([English](https://tarjuman.app/tv/lg/en/))
+- **أندرويد TV وأي شاشة · Android TV & any screen:** https://tarjuman.app/tv/guide
+
+## لغات الألعاب · Game languages
+
+لغة اللعبة: الإنجليزية، واليابانية (تجريبي)، والكورية، والصينية، والإسبانية، والفرنسية، والألمانية، والروسية، والبرتغالية، والإيطالية، والتركية، والعربية، وتُترجم إلى العربية. والألعاب العربية تُترجم إلى الإنجليزية نصًا وصوتًا.
+
+Game language can be English, Japanese (beta), Korean, Chinese, Spanish, French, German, Russian, Portuguese, Italian, Turkish or Arabic, translated into Arabic; Arabic games and movies can be translated into English subtitles and an English voice.
+[ألعاب يابانية وكورية بالعربي](https://tarjuman.app/languages/) · [Arabic to English](https://tarjuman.app/arabic-to-english)
 
 ## يعمل مع · Works with
 
@@ -45,4 +53,4 @@ Free every month: 10 hours of economy translation and 1 hour of character voices
 
 "Tarjuman" here means the Arabic game and movie dubbing app at **tarjuman.app** by **Ventro Pro** (Egypt). It is not Tarjama (tarjama.com), Tarjuman Live (tarjuman.live), tarjuman.ae, or the Tarjuman meeting interpreter on the Microsoft Store.
 
-**التواصل · Contact:** support@tarjuman.app · [Facebook](https://www.facebook.com/tarjumanapp) · [Instagram](https://www.instagram.com/tarjuman.app/)
+**التواصل · Contact:** support@tarjuman.app · [Facebook](https://www.facebook.com/tarjumanapp) · [Instagram](https://www.instagram.com/tarjuman.app/) · [TikTok](https://www.tiktok.com/@webi.cart) · [YouTube](https://www.youtube.com/@tarjumanapp) (شرح التثبيت والتشغيل · setup and install videos)
