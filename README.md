@@ -1,24 +1,48 @@
 # ترجمان · Tarjuman
 
-اسمع حوار الألعاب والأفلام بصوت عربي. ترجمان يسمع الحوار الإنجليزي من سماعة الشاشة، ويقوله لك بصوت عربي في نفس اللحظة.
+**ترجمان (Tarjuman)** تطبيق يسمع حوار الألعاب والأفلام بالإنجليزية من سماعة الشاشة، ويقوله لك **بصوت عربي فوري** بعد ثانية تقريبًا، بلهجتك: مصري أو فصحى أو خليجي أو شامي. صوت رجل للرجال وصوت امرأة للنساء، والترجمة مكتوبة أيضًا.
 
-Hear game and movie dialogue in Arabic. Tarjuman listens to English dialogue from your TV speaker and says it in an Arabic voice right away.
+**Tarjuman** is an app that hears English game and movie dialogue from your TV speaker and speaks it in a **live Arabic voice** about a second later, in your dialect (Egyptian, Modern Standard, Gulf or Levantine), with a male voice for men and a female voice for women, plus on-screen Arabic subtitles.
+
+🌐 **الموقع الرسمي · Official website: https://tarjuman.app**
 
 ## التحميل · Download
 
-**[حمّل أحدث نسخة لأندرويد · Download the latest Android version](https://github.com/ahmedsamyegy200-stack/tarjuman-app/releases/latest/download/Tarjuman.apk)**
+- **أندرويد · Android:** [Tarjuman.apk (أحدث نسخة · latest)](https://github.com/ahmedsamyegy200-stack/tarjuman-app/releases/latest/download/Tarjuman.apk) — أو من https://tarjuman.app/download
+- **آيفون والكمبيوتر من المتصفح · iPhone & computer (browser):** https://tarjuman.app/app/
+- **ويندوز · Windows PC app:** https://tarjuman.app/pc/ — يسمع صوت الكمبيوتر نفسه ويعرض الترجمة فوق اللعبة
+- **الترجمة على التلفزيون · Subtitles on the TV:** LG وأندرويد TV — https://tarjuman.app/tv/guide
 
-الموقع · Website: https://tarjuman.app
+## يعمل مع · Works with
 
-### التثبيت
-1. حمّل الملف `Tarjuman.apk` من الرابط فوق.
-2. افتحه من الإشعارات أو من «التنزيلات». لو أندرويد طلب، اسمح بالتثبيت من المتصفح.
-3. افتح ترجمان، وسجّل بحساب جوجل، وابدأ.
+PS5 · PS4 · Xbox Series X|S · Xbox One · Nintendo Switch · ألعاب الكمبيوتر · Netflix · YouTube — أي صوت إنجليزي يخرج من الشاشة، **بدون أي توصيل بالكونسول وبدون حساب بلايستيشن**.
 
-### Install
-1. Download `Tarjuman.apk` from the link above.
-2. Open it from your notifications or Downloads. If Android asks, allow installs from your browser.
-3. Open Tarjuman, sign in with Google, and start.
+Any English audio from a TV or speaker. **No console connection, no Remote Play, no PlayStation account, and the game doesn't need subtitles**, because Tarjuman listens to the spoken dialogue instead of reading on-screen text.
 
-مجاني للتجربة: 10 ساعات ترجمة اقتصادية وساعة بأصوات الشخصيات كل شهر.
-Free to try: 10 hours of economy translation and 1 hour of character voices every month.
+## صفحات مفيدة · Guides
+
+- [ترجمة ألعاب بلايستيشن PS5 وPS4 إلى العربية بالصوت](https://tarjuman.app/playstation/)
+- [GTA 6 بالعربي](https://tarjuman.app/games/gta-6-arabic) · [GTA 6 in Arabic](https://tarjuman.app/games/gta-6-in-arabic)
+- [Red Dead Redemption 2 بالعربي](https://tarjuman.app/games/rdr2-arabic)
+- [تطبيق ترجمة الألعاب إلى العربية للأندرويد](https://tarjuman.app/android/)
+- [برنامج ترجمة الألعاب للكمبيوتر](https://tarjuman.app/pc/)
+- [أفضل برامج ترجمة الألعاب للعربي: مقارنة](https://tarjuman.app/guides/best-game-translator-arabic)
+
+## السعر · Price
+
+مجاني كل شهر: 10 ساعات ترجمة اقتصادية وساعة بأصوات الشخصيات، وبعدها [باقات ساعات](https://tarjuman.app/pay/).
+Free every month: 10 hours of economy translation and 1 hour of character voices; paid hour packs after that.
+
+## التثبيت على أندرويد · Install on Android
+
+1. حمّل `Tarjuman.apk` من الرابط فوق · Download `Tarjuman.apk` above.
+2. افتحه من الإشعارات أو «التنزيلات»، واسمح بالتثبيت لو أندرويد طلب · Open it from notifications or Downloads; allow installs if asked.
+3. افتح ترجمان، وسجّل بحساب جوجل، وابدأ · Open Tarjuman, sign in with Google, and start.
+
+## عن الاسم · About the name
+
+ترجمان هنا = التطبيق على **tarjuman.app** من **Ventro Pro** (مصر). ليس Tarjama (tarjama.com)، ولا Tarjuman Live (tarjuman.live)، ولا tarjuman.ae، ولا برنامج Tarjuman للاجتماعات على Microsoft Store.
+
+"Tarjuman" here means the Arabic game and movie dubbing app at **tarjuman.app** by **Ventro Pro** (Egypt). It is not Tarjama (tarjama.com), Tarjuman Live (tarjuman.live), tarjuman.ae, or the Tarjuman meeting interpreter on the Microsoft Store.
+
+**التواصل · Contact:** support@tarjuman.app · [Facebook](https://www.facebook.com/tarjumanapp) · [Instagram](https://www.instagram.com/tarjuman.app/)
